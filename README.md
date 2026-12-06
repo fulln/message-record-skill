@@ -4,7 +4,7 @@ Official public client for the Message Record skill. It creates a private, local
 
 The package is distributed from [chatsummary.fulleen.com/skill.zip](https://chatsummary.fulleen.com/skill.zip). This repository contains the public client only; private service source is not included.
 
-The client and preview template are free to use. The first pixel-perfect template preview costs 100 Fulleen points; any optional online sharing follows the service's current confirmation and pricing prompts.
+The client and the sample report are free. The first claim of the pixel template costs 100 Fulleen points. Report generation runs locally after claiming the template. Optional server-side illustrations are billed separately.
 
 ## Usage
 
